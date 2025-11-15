@@ -1,0 +1,11 @@
+/* form.css */
+form{background:#fff;padding:16px;border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,0.06)}
+.row{display:flex;flex-direction:column;margin-bottom:12px}
+label{font-weight:700;margin-bottom:6px}
+input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6e6e9;font-size:15px}
+.error{color:#c23;background:#fff6f7;padding:8px;border-radius:8px;margin-top:6px;font-size:13px;border:1px solid #f0c}
+.success{color:green;background:#f0fff3;padding:10px;border-radius:8px;margin-top:10px}
+.actions{display:flex;gap:8px;align-items:center}
+.btn.primary{background:var(--brand);color:#fff;font-weight:700;border-radius:8px;padding:10px 14px;border:none}
+.preview{margin-top:14px;background:#fff;padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+@media(min-width:700px){ .two{display:flex;gap:12px} .two .row{flex:1} }

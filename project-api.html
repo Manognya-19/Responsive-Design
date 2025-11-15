@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>API Integration — Posts</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/api.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand no-highlight" href="index.html">← Back</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>API Integration — Posts</h1>
+    <div class="controls">
+      <input id="searchQ" type="search" placeholder="Search posts by title or body..." />
+      <button id="refresh" class="btn">Refresh</button>
+    </div>
+
+    <div id="status" class="loader">Loading posts…</div>
+    <div id="posts" class="posts" aria-live="polite"></div>
+    <div class="pager" id="pager"></div>
+  </main>
+
+  <script src="js/api.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Form & Validation Demo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/form.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand no-highlight" href="index.html">← Back</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact Form — Validation Demo</h1>
+    <p>Try invalid input to see validation messages. This demo does not send data to a server.</p>
+
+    <form id="demoForm" novalidate>
+      <div class="two">
+        <div class="row">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required minlength="3" />
+          <div class="error" id="err-name" style="display:none"></div>
+        </div>
+
+        <div class="row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <div class="error" id="err-email" style="display:none"></div>
+        </div>
+      </div>
+
+      <div class="row">
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic" required>
+          <option value="">Choose a topic</option>
+          <option>General</option>
+          <option>Project inquiry</option>
+          <option>Bug report</option>
+        </select>
+        <div class="error" id="err-topic" style="display:none"></div>
+      </div>
+
+      <div class="row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us about your request..." required minlength="10"></textarea>
+        <div class="error" id="err-message" style="display:none"></div>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn primary">Send</button>
+        <button type="button" id="resetBtn" class="btn">Reset</button>
+        <span id="status" aria-live="polite" style="margin-left:auto;color:var(--muted)"></span>
+      </div>
+    </form>
+
+    <div id="preview" class="preview" style="display:none">
+      <h3>Submission Preview</h3>
+      <div id="previewContent"></div>
+    </div>
+  </main>
+
+  <script src="js/form.js"></script>
+</body>
+</html>

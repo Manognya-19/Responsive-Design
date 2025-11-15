@@ -1,0 +1,50 @@
+/* api.css */
+.controls{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    margin-bottom:12px
+}
+input[type="search"]{
+    padding:8px;
+    border-radius:8px;
+    border:1px solid #e6e6e9;
+    flex:1
+}
+.posts{
+    display:grid;
+    gap:12px
+}
+.post{
+    padding:12px;
+    border-radius:10px;
+    background:#fff;
+    box-shadow:0 6px 20px rgba(0,0,0,0.04)
+}
+.meta{
+    color:var(--muted);
+    font-size:13px;
+    margin-bottom:6px
+}
+.pager{
+    display:flex;
+    gap:8px;justify-content:center;
+    margin-top:14px
+}
+.btn{
+    padding:8px 12px;
+    border-radius:8px;
+    border:1px solid #eee;
+    background:#fff;
+    cursor:pointer
+}
+.btn.primary{
+    background:var(--brand);
+    color:#fff;
+    border-color:var(--brand)
+}
+.loader{
+    padding:18px;
+    text-align:center;
+    color:var(--muted)
+}

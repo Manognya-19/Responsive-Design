@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cognifyz — Responsive Projects</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="logo" href="#">
+      <span class="logo-circle">WS</span>
+      <span class="brand-text">WebDev Showcase</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ <span class="sr-only">Open navigation</span>
+    </button>
+
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="project-form.html">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+
+
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Responsive Front-End Project</h1>
+          <p>Build beautiful, accessible layouts that adapt across phones, tablets and desktops.</p>
+          <p><a class="btn" href="#projects">See Projects</a></p>
+        </div>
+        <div class="hero-image" role="img" aria-label="Laptop showing responsive sites">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop" alt="Laptop showing responsive web design" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="container features-section">
+      <h2 class="section-title">Key Features</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Mobile-first</h3>
+          <p>Design starts small and scales up cleanly with media queries.</p>
+        </article>
+        <article class="card">
+          <h3>Flexible Layouts</h3>
+          <p>CSS Grid and Flexbox make responsive arrangements simple.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Semantic markup and focus states suitable for keyboard and screen readers.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container projects-section">
+      <h2 class="section-title">Example Projects</h2>
+
+      <div class="project-grid">
+
+        <!-- Project 1: interactive -->
+        <article class="project">
+          <div class="project-images">
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="Interactive 1">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200&auto=format&fit=crop" alt="Interactive 2">
+          </div>
+          <div class="project-body">
+            <h4>Interactive Website</h4>
+            <p>Responsive image gallery with lightbox and filters.</p>
+            <a class="link-btn" href="project-interactive.html">Open Project</a>
+          </div>
+        </article>
+
+        <!-- Project 2: api -->
+        <article class="project">
+          <div class="project-images">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="API 1">
+            <img src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40?q=80&w=1200&auto=format&fit=crop" alt="API 2">
+          </div>
+          <div class="project-body">
+            <h4>API Integration</h4>
+            <p>Fetches posts from an API, search and simple pagination.</p>
+            <a class="link-btn" href="project-api.html">Open Project</a>
+          </div>
+        </article>
+
+        <!-- Project 3: form -->
+        <article class="project">
+          <div class="project-images">
+            <img src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40?q=80&w=1200&auto=format&fit=crop" alt="Form 1">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Form 2">
+          </div>
+          <div class="project-body">
+            <h4>Form & Validation</h4>
+            <p>Accessible form, live validation and submission preview.</p>
+            <a class="link-btn" href="project-form.html">Open Project</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> WebDev Showcase</p>
+
+    <p class="socials">
+      <a href="https://github.com/Manognya-19" target="_blank">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/kadarlamanognya" target="_blank">LinkedIn</a>
+    </p>
+  </div>
+</footer>
+
+
+
+  <script src="js/main.js"></script>
+</body>
+</html>

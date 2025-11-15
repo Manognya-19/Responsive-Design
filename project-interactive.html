@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive Website — Gallery</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/interactive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand no-highlight" href="index.html">← Back</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Interactive Website — Image Gallery</h1>
+    <p class="muted">Filter images by category and click an image to open the lightbox.</p>
+
+    <div class="controls" role="toolbar" aria-label="Gallery filters">
+      <button class="btn active" data-filter="all">All</button>
+      <button class="btn" data-filter="nature">Nature</button>
+      <button class="btn" data-filter="workspace">Workspace</button>
+      <button class="btn" data-filter="code">Code</button>
+
+      <div class="search" style="margin-left:auto">
+        <label for="q" class="sr-only">Search</label>
+        <input id="q" type="search" placeholder="Search..." />
+        <button class="btn" id="qClear">Clear</button>
+      </div>
+    </div>
+
+    <div id="gallery" class="gallery" aria-live="polite"></div>
+
+    <!-- lightbox -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button class="close" id="lbClose">Close</button>
+      <img id="lbImg" alt="">
+    </div>
+  </main>
+
+  <script src="js/interactive.js"></script>
+</body>
+</html>
+
